@@ -1,5 +1,6 @@
 # Growth For Impact — Resume Screening Prototype
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 A single-page web app that **scores and ranks resumes against real job descriptions**, built as a screening prototype for Growth For Impact.
 
 ## What it does
@@ -30,3 +31,14 @@ Opening `index.html` directly also works in most browsers.
 ## Note
 
 This is a **prototype** built for evaluation: the dataset is a fixed snapshot and the scoring is a rules-based model, not a trained ML ranker.
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
